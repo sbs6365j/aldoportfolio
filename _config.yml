@@ -20,8 +20,8 @@
 
 title: Aldo.CR2
 email: sbs6365j@gmail.com
-description: >- # this means to ignore newlines until "baseurl:"
-  You've found my portfolio!!
+description: >-
+  Engineering, robotics and research.
 url: "https://sbs6365j.github.io"
 baseurl: "/aldoportfolio"
 twitter_username: jekyllrb
