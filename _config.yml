@@ -22,8 +22,8 @@ title: Aldo.CR2
 email: sbs6365j@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
   You've found my portfolio!!
-baseurl: "" # the subpath of your site, e.g. /blog
-url: "" # the base hostname & protocol for your site, e.g. http://example.com
+url: "https://sbs6365j.github.io"
+baseurl: "/aldoporfolio"
 twitter_username: jekyllrb
 github_username:  jekyll
 
