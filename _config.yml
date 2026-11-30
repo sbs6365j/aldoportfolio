@@ -23,7 +23,7 @@ email: sbs6365j@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
   You've found my portfolio!!
 url: "https://sbs6365j.github.io"
-baseurl: "/aldoporfolio"
+baseurl: "/aldoportfolio"
 twitter_username: jekyllrb
 github_username:  jekyll
 
