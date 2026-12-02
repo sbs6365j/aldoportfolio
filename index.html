@@ -1,0 +1,23 @@
+---
+layout: default
+title: Home
+---
+<section class="hero-intro">
+  <h1>Hi, I'm Aldo.</h1>
+  <p class="lead">I build robots with team 8068Y Isomagnetic at the School of Science and Technology, Singapore. This is where I keep my projects.</p>
+</section>
+
+<h2>Featured projects</h2>
+<div class="cards">
+  {% assign sorted = site.projects | sort: "order" %}
+  {% for p in sorted %}
+  <a class="card" href="{{ p.url | relative_url }}">
+    {% if p.image %}<img src="{{ p.image | relative_url }}" alt="">{% else %}<div class="ph"></div>{% endif %}
+    <div class="card-body">
+      <h3>{{ p.title }}</h3>
+      <p>{{ p.summary }}</p>
+      <p class="tags">{% for t in p.tags %}<span class="tag">{{ t }}</span>{% endfor %}</p>
+    </div>
+  </a>
+  {% endfor %}
+</div>
